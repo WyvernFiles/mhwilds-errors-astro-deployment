@@ -1,9 +1,10 @@
 /* ===== Create toggletheme button and save to browser cache===== */
 
-export function toggleTheme() {
-  const html = document.documentElement;
-  const button = document.getElementById("themeToggle");
-  const theme = html.getAttribute("data-theme") === "light" ? "dark" : "light";
+const button = document.getElementById("themeToggle") as HTMLButtonElement;
+
+export function toggleTheme(): void {
+const html = document.documentElement as HTMLElement;
+const theme = html.getAttribute("data-theme") === "light" ? "dark" : "light";
 
   html.setAttribute("data-theme", theme);
   button.textContent = theme === "light" ? "☾" : "☀";
@@ -12,13 +13,12 @@ export function toggleTheme() {
 
 /* ===== add click eventListener to toggletheme function ===== */
 
-export function initializeTheme() {
+export function initializeTheme(): void {
   document.addEventListener("DOMContentLoaded", () => {
-    const themeButton = document.getElementById("themeToggle");
-    themeButton.textContent =
+    button.textContent =
       document.documentElement.getAttribute("data-theme") === "light"
         ? "☾"
         : "☀";
-    themeButton.addEventListener("click", toggleTheme);
+    button.addEventListener("click", toggleTheme);
   });
 }
