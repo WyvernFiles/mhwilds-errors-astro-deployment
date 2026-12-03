@@ -1,5 +1,5 @@
 ---
-import HeadLayout from "../layouts/head-layout.astro";
+import HeadLayout from "../../../layouts/head-layout.astro";
 ---
 
 <HeadLayout title="Intel 13th & 14th Gen CPUs Solution and Workaround">
@@ -11,15 +11,15 @@ import HeadLayout from "../layouts/head-layout.astro";
     Certain Intel CPUs belonging to Generations 13th and 14th are susceptible to
     instability, as they may contain a documented manufacturing defect. If the
     CPU is affected but not degraded,
-    <b>a BIOS update</b> may resolve the issue. If it suffers from degradation, a
-    workaround through the
+    <b>a BIOS update</b> may resolve the issue. If it suffers from degradation,
+    a workaround through the
     <b>Intel Extreme Tuning Utility application (XTU)</b> exists.
   </p>
 
   <p>
     First, you must ensure your
-    <b>BIOS is updated to the latest version</b> available, since Intel released an
-    update aimed at fixing unstable 13th/14th Gen CPUs.
+    <b>BIOS is updated to the latest version</b> available, since Intel released
+    an update aimed at fixing unstable 13th/14th Gen CPUs.
   </p>
 
   <h2>1. Update your BIOS.</h2>
@@ -29,7 +29,9 @@ import HeadLayout from "../layouts/head-layout.astro";
     <b>motherboard's manufacturer and specific product</b>.
   </p>
 
-  <p><b>On Windows:</b></p>
+  <p>
+    <b>On Windows:</b>
+  </p>
 
   <ul>
     <li>On your PC, search for "System Information"</li>
@@ -56,8 +58,8 @@ import HeadLayout from "../layouts/head-layout.astro";
   </p>
 
   <p>
-    <b>Prerequisite:</b> Intel XTU requires an unlocked processor and a chipset that
-    supports full overclocking. To learn whether you possess those:
+    <b>Prerequisite:</b> Intel XTU requires an unlocked processor and a chipset
+    that supports full overclocking. To learn whether you possess those:
   </p>
 
   <ul>
@@ -69,13 +71,14 @@ import HeadLayout from "../layouts/head-layout.astro";
     If it does not end in a suffix, or contains only an F (i.e. 13th Gen
     Intel(R) Core(TM) i7-13700F), then it is a locked processor, and you must
     navigate to
-    <a href="/errors/graphics/fatal-d3d-error-dxgi-device-removed/"
-      >Fatal-D3D-Error-DXGI-Device-Removed</a
-    >
-    to try general solutions. Otherwise, if it ends with the following suffixes: K/KF/KS
-    (i.e. 13th Gen Intel(R) Core(TM) i7-13700K), it is an unlocked processor. If your
-    is unlocked, find "BaseBoard Product" in the same page. If it's a Z-series motherboard
-    (i.e. ROG STRIX Z790-F GAMING WIFI II), then it is compatible with XTU.
+    <a href="/errors/graphics/fatal-d3d-error-dxgi-device-removed/">
+      Fatal-D3D-Error-DXGI-Device-Removed
+    </a>
+    to try general solutions. Otherwise, if it ends with the following suffixes:
+    K/KF/KS (i.e. 13th Gen Intel(R) Core(TM) i7-13700K), it is an unlocked
+    processor. If your is unlocked, find "BaseBoard Product" in the same page.
+    If it's a Z-series motherboard (i.e. ROG STRIX Z790-F GAMING WIFI II), then
+    it is compatible with XTU.
   </p>
 
   <p>
@@ -84,10 +87,10 @@ import HeadLayout from "../layouts/head-layout.astro";
   <ul>
     <li>
       Open Intel XTU, or download it
-      <a
-        href="https://www.intel.com/content/www/us/en/download/17881/intel-extreme-tuning-utility-intel-xtu.html"
-        >here</a
-      >. At the time of writing, the XTUSetup version compatible with CPU
+      <a href="https://www.intel.com/content/www/us/en/download/17881/intel-extreme-tuning-utility-intel-xtu.html">
+        here
+      </a>
+      . At the time of writing, the XTUSetup version compatible with CPU
       Generations 13th/14th is 7.14
     </li>
     <li>In the application, navigate to Advanced Tuning</li>
@@ -102,9 +105,10 @@ import HeadLayout from "../layouts/head-layout.astro";
     <li>
       Launch the game and test whether crashes persist. If they do, revert
       Performance Core Ratio to original value, and navigate to the
-      <a href="/errors/graphics/fatal-d3d-error-dxgi-device-removed/"
-        >Fatal D3D Error</a
-      > page to try general solutions.
+      <a href="/errors/graphics/fatal-d3d-error-dxgi-device-removed/">
+        Fatal D3D Error
+      </a>{" "}
+      page to try general solutions.
     </li>
   </ul>
 </HeadLayout>

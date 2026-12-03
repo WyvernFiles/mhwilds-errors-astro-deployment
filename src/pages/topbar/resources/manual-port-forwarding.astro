@@ -1,5 +1,5 @@
 ---
-import HeadLayout from "../layouts/head-layout.astro";
+import HeadLayout from "../../../layouts/head-layout.astro";
 ---
 
 <HeadLayout title="Manual Port Forwarding">
@@ -33,9 +33,10 @@ import HeadLayout from "../layouts/head-layout.astro";
     Otherwise, a dynamic IP address may assign a new IP address later, breaking
     your port forwarding rules. To learn how to set up a static IP address,
     visit
-    <a href="/how-to-set-up-a-static-ip-address/"
-      >How to set up a Static IP Address</a
-    >. If you already have one set up, continue reading.
+    <a href="/how-to-set-up-a-static-ip-address/">
+      How to set up a Static IP Address
+    </a>
+    . If you already have one set up, continue reading.
   </p>
 
   <h2>How do you manually forward ports?</h2>
@@ -44,15 +45,16 @@ import HeadLayout from "../layouts/head-layout.astro";
     it, or if it is unavailable or doesn't work. You will have to manually open
     specific ports to the game's servers to allow a stable connection. This is
     done by accessing your router's admin page. To learn how, visit
-    <a href="/how-to-access-your-router's-admin-page/"
-      >How to Access your Router's Admin Page</a
-    >.
+    <a href="/how-to-access-your-router's-admin-page/">
+      How to Access your Router's Admin Page
+    </a>
+    .
   </p>
 
   <p>
-    In your router's admin page, the names <b>vary based on brand.</b> You will need
-    to find the function which allows you to manually open ports. Look for keywords
-    such as:
+    In your router's admin page, the names <b>vary based on brand.</b> You will
+    need to find the function which allows you to manually open ports. Look for
+    keywords such as:
   </p>
   <ul>
     <li>Port Forwarding</li>
@@ -89,18 +91,19 @@ import HeadLayout from "../layouts/head-layout.astro";
     </li>
     <li>
       Port Range: Enter the ports listed on the
-      <a href="https://www.monsterhunter.com/support/wilds/faq/detail/041"
-        >official Capcom page.</a
-      >
-      If it's a range (i.e. 3478-3480), use the hyphen. If it's a single port, just
-      type the number.
+      <a href="https://www.monsterhunter.com/support/wilds/faq/detail/041">
+        official Capcom page.
+      </a>
+      If it's a range (i.e. 3478-3480), use the hyphen. If it's a single port,
+      just type the number.
     </li>
   </ul>
 
   <p>
-    <b>Security Note:</b> In the official page, The UDP range required for all platforms
-    is massive. Opening such a range of ports is not necessarily a concern on a secure,
-    private network. However, in shared networks with many other devices like a campus's,
-    open ports may be at greater risk from malware and other threats.
+    <b>Security Note:</b> In the official page, The UDP range required for all
+    platforms is massive. Opening such a range of ports is not necessarily a
+    concern on a secure, private network. However, in shared networks with many
+    other devices like a campus's, open ports may be at greater risk from
+    malware and other threats.
   </p>
 </HeadLayout>

@@ -1,0 +1,20 @@
+#searchBar {
+  width: 100%;
+  padding: 8px;
+  border: 2px solid var(--dark-border);
+  border-radius: 18px;
+  background-color: var(--dark-searchbar-background);
+  color: var(--dark-text-body);
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 14px;
+  outline: none;
+  margin-top: 6px;
+  text-align: left;
+  position: sticky;
+  top: 0px;
+}
+
+#searchBar:focus {
+  border-color: var(--dark-main);
+  background-color: #2a3038;
+}

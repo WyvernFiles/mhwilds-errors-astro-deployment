@@ -1,0 +1,37 @@
+.topbar {
+  display: flex;
+  background-color: var(--dark-topbar-background);
+  height: 56px;
+  padding: 0px 20px;
+  border: 1px solid var(--dark-border);
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* ===== Topbar Elements ===== */
+
+.nav-btn {
+  display: flex;
+  align-self: stretch;
+  align-items: center;
+  padding: 0px 20px;
+  border-right: 1px solid var(--dark-border);
+}
+.topbar .nav-btn.active {
+  background-color: var(--dark-topbar-active);
+}
+.nav-btn:first-child {
+  margin-left: -20px;
+  padding-left: 20px;
+}
+
+#themeToggle {
+  margin-left: auto;
+  padding: 6px 9px;
+  border-radius: 6px;
+  color: black;
+  font-size: 12px;
+  cursor: pointer;
+}
