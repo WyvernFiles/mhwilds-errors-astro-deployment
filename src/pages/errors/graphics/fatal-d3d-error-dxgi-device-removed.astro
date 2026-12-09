@@ -1,8 +1,8 @@
 ---
-import HeadLayout from "../../../layouts/head-layout.astro";
+import BaseLayout from "../../../layouts/base-layout.astro";
 ---
 
-<HeadLayout title="Fatal D3D Error">
+<BaseLayout title="Fatal D3D Error">
   <h1>Fatal D3D Error: DXGI_ERROR_DEVICE_REMOVED / E_ACCESSDENIED</h1>
 
   <h2>Briefing:</h2>
@@ -23,8 +23,9 @@ import HeadLayout from "../../../layouts/head-layout.astro";
   </p>
   <p>
     While this error is GPU-related, some of these CPUs come with a
-    manufacturing defect that has a known root cause which may cause this exact
-    error. If you own such CPUs, try the fixes in
+    manufacturing defect which may cause this exact error. If you own such a
+    CPU, and suspect it is degraded (e.g. you notice instability in other than
+    Monster Hunter) try the fixes in
     <a href="/intel-13th-&-14th-gen-cpus-solution-and-workaround/">
       Intel 13th & 14th Gen CPUs Solution and Workaround
     </a>
@@ -400,4 +401,4 @@ import HeadLayout from "../../../layouts/head-layout.astro";
     by filling out their technical inquiry contact form. Include your platform,
     and the troubleshooting steps you already took.
   </p>
-</HeadLayout>
+</BaseLayout>
