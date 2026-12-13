@@ -1,0 +1,32 @@
+.sidebar {
+  height: calc(100vh - 56px);
+  width: 240px;
+  background-color: var(--dark-sidebar-background);
+  padding: 8px;
+  position: sticky;
+  top: 56px;
+  text-align: center;
+  overflow-y: auto;
+}
+.sidebar h2 {
+  color: var(--dark-text-primary);
+
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+.sidebar ul {
+  list-style: none;
+  padding: 0px;
+  margin: 0;
+}
+.sidebar li {
+  border: 1px solid var(--dark-border);
+  background-color: var(--dark-sidebar-items);
+  border-radius: 12px;
+  padding: 4px;
+  margin-bottom: 10px;
+}
+
+.sidebar li.active {
+  background-color: var(--dark-sidebar-active);
+}

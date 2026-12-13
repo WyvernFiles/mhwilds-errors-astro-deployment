@@ -4,7 +4,7 @@
 const items = [
   { label: "Home", file: "/" },
   { label: "About", file: "/topbar/about/" },
-  { label: "Resources", file: "/topbar/resources/" },
+  { label: "Resources", file: "/topbar/resources/resources/" },
 ];
 
 // Normalize URLs to assign the "active" class
@@ -14,22 +14,22 @@ const currentPath = Astro.url.pathname.replace(/\/+$/, "");
 
 <!-- Identify the topbar, map its items to label/file to assign names and links and "active" class status -->
 <nav class="topbar">
-  {
-    items.map((item) => (
-      <a
-        href={item.file}
-        class={
-          item.file.replace(/\/+$/, "") === currentPath
-            ? "nav-btn active"
-            : "nav-btn"
-        }
-      >
-        {item.label}
-      </a>
-    ))
-  }
+  {items.map((item) => (
+    <a
+      href={item.file}
+      class={
+        item.file.replace(/\/+$/, "") === currentPath
+          ? "nav-btn active"
+          : "nav-btn"
+      }
+    >
+      {item.label}
+    </a>
+  ))}
 
   <!-- Build the themetoggle button -->
 
-  <button type="button" id="themeToggle">☾</button>
+  <button type="button" id="themeToggle">
+    ☾
+  </button>
 </nav>

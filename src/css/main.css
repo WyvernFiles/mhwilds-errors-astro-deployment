@@ -1,0 +1,176 @@
+/* ===== IBM Plex Fonts ===== */
+
+@font-face {
+  font-family: "IBM Plex Sans";
+  src: url("../fonts/woff2/IBM Plex Sans Var-Roman.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Sans";
+  src: url("../fonts/woff2/IBM Plex Sans Var-Italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 100 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("../fonts/woff2/IBM Plex Mono Var-Roman.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("../fonts/woff2/IBM Plex Mono Var-Italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 100 700;
+  font-display: swap;
+}
+
+/* ===== Colour Palette ===== */
+:root {
+  --dark-main: #75bfff;
+
+  --dark-background: #252a32;
+
+  --dark-text-primary: #e4eaf1;
+  --dark-text-body: #c6d0dc;
+
+  --dark-sidebar-background: #3a424c;
+  --dark-sidebar-items: #303740;
+  --dark-sidebar-active: #001221;
+
+  --dark-topbar-background: #373c43;
+  --dark-topbar-active: #001221;
+
+  --dark-searchbar-background: #323840;
+
+  --dark-border: #4a5460;
+
+  --light-main: #28536f;
+
+  --light-background: #dce5ec;
+
+  --light-text-primary: #172633;
+  --light-text-body: #354858;
+
+  --light-sidebar-background: #c4d1dc;
+  --light-sidebar-items: #dce5ec;
+  --light-sidebar-active: #e8f2fc;
+
+  --light-topbar-background: #cbd7e1;
+  --light-topbar-active: #e8f2fc;
+
+  --light-searchbar-background: #e4ebf0;
+
+  --light-border: #a3b2bf;
+}
+
+/* ===== Global ===== */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ===== Layout ===== */
+
+.layout {
+  display: flex;
+}
+
+body {
+  margin: 0;
+  background-color: var(--dark-background);
+  color: var(--dark-text-body);
+  font-family: "IBM Plex Sans", sans-serif;
+  line-height: 1.6;
+}
+
+/* ===== Main ===== */
+
+.main {
+  background-color: var(--dark-background);
+  flex: 1;
+  padding: 25px;
+  max-width: 75ch;
+}
+
+a {
+  color: var(--dark-main);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--dark-text-primary);
+  text-decoration: underline;
+}
+
+/* ===== Headings ===== */
+
+h1,
+h2,
+h3 {
+  font-family: "IBM Plex Sans", sans-serif;
+  line-height: 1.4;
+}
+
+h1 {
+  margin-bottom: 22px;
+  color: var(--dark-text-primary);
+  font-size: 30px;
+}
+
+h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: var(--dark-main);
+  font-size: 24px;
+}
+
+h3 {
+  margin-top: 24px;
+  margin-bottom: 10px;
+  color: var(--dark-text-primary);
+  font-size: 20px;
+}
+
+/* ===== Paragraphs and Lists ===== */
+
+p {
+  margin-bottom: 14px;
+}
+
+b,
+strong {
+  color: var(--dark-main);
+}
+
+ul {
+  padding-left: 24px;
+}
+
+li {
+  margin-bottom: 12px;
+}
+
+/* ===== Responsive Layout ===== */
+@media (max-width: 760px) {
+  .layout {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    top: auto;
+  }
+}

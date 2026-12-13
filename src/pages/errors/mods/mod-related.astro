@@ -1,8 +1,8 @@
 ---
-import HeadLayout from "../../../layouts/head-layout.astro";
+import BaseLayout from "../../../layouts/base-layout.astro";
 ---
 
-<HeadLayout title="Mod-Related">
+<BaseLayout title="Mod-Related">
   <h1>Mod-Related Issues</h1>
   <h2>Briefing:</h2>
   <p>
@@ -32,8 +32,8 @@ import HeadLayout from "../../../layouts/head-layout.astro";
     <li>
       Move the lua scripts, the "REFramework" folder, the "dinput8.dll" file,
       and any other content you recognize as modded
-      <b>outside the "MonsterHunterWilds" folder</b> and into a backup folder to make
-      restoration easy.
+      <b>outside the "MonsterHunterWilds" folder</b> and into a backup folder to
+      make restoration easy.
     </li>
     <li>
       Test the game. If the issue is gone, mods are likely to have been the
@@ -45,21 +45,26 @@ import HeadLayout from "../../../layouts/head-layout.astro";
   <p>
     After confirming the game is stable without mods, you may begin adding them
     one by one, while
-    <strong
-      >testing the game for a session or two after every addition to isolate the
-      culprit</strong
-    >. <br /><br />Make sure that your modded files are downloaded from
-    <strong
-      >trusted sources such as Nexus Mods or known GitHub repositories and that
-      they are all up-to-date.</strong
-    >
-    If you are uncertain of whether your mods are of the latest release, find their
-    official release pages to verify you have the latest version.<br /><br
-    />When adding modded files to your game's folder, be sure to
-    <strong
-      >follow the creator's instructions carefully regarding their placement in
-      the game's folder.</strong
-    >
+    <strong>
+      testing the game for a session or two after every addition to isolate the
+      culprit
+    </strong>
+    . <br />
+    <br />
+    Make sure that your modded files are downloaded from
+    <strong>
+      trusted sources such as Nexus Mods or known GitHub repositories and that
+      they are all up-to-date.
+    </strong>
+    If you are uncertain of whether your mods are of the latest release, find
+    their official release pages to verify you have the latest version.
+    <br />
+    <br />
+    When adding modded files to your game's folder, be sure to
+    <strong>
+      follow the creator's instructions carefully regarding their placement in
+      the game's folder.
+    </strong>
   </p>
 
   <p>
@@ -70,4 +75,4 @@ import HeadLayout from "../../../layouts/head-layout.astro";
     creator to raise awareness may be your only option if workarounds are not
     present.
   </p>
-</HeadLayout>
+</BaseLayout>

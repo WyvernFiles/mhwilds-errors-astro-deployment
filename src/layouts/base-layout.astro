@@ -1,6 +1,12 @@
 ---
 import Sidebar from "../components/Sidebar.astro";
 import Topbar from "../components/Topbar.astro";
+import "../css/main.css";
+import "../css/light-theme-main.css";
+import "../css/searchbar.css";
+import "../css/topbar.css";
+import "../css/sidebar.css";
+
 const { title } = Astro.props;
 ---
 
@@ -12,7 +18,6 @@ const { title } = Astro.props;
     <!-- Link icon to nothing to eliminate favicon browser request and 17ms delay -->
     <link rel="icon" href="data:," />
     <title>{title}</title>
-    <link rel="stylesheet" href="/css/style.css" />
     <!-- applysavedtheme remains in scripts to load first -->
     <script src="/scripts/js/applysavedtheme.js" is:inline></script>
     <script>

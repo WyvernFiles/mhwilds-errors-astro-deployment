@@ -1,0 +1,72 @@
+html[data-theme="light"] body,
+html[data-theme="light"] .main {
+  background-color: var(--light-background);
+  color: var(--light-text-body);
+}
+
+html[data-theme="light"] .topbar {
+  background-color: var(--light-topbar-background);
+  border-color: var(--light-border);
+}
+
+html[data-theme="light"] .topbar .nav-btn.active {
+  background-color: var(--light-topbar-active);
+}
+
+/* ===== Sidebar ===== */
+
+html[data-theme="light"] .sidebar {
+  background-color: var(--light-sidebar-background);
+}
+
+html[data-theme="light"] .sidebar li {
+  background-color: var(--light-sidebar-items);
+  border-color: var(--light-border);
+}
+
+html[data-theme="light"] .sidebar li.active {
+  background-color: var(--light-sidebar-active);
+}
+
+/* ===== Headers ===== */
+
+html[data-theme="light"] h1,
+html[data-theme="light"] h3 {
+  color: var(--light-text-primary);
+}
+
+html[data-theme="light"] h2 {
+  color: var(--light-main);
+}
+
+html[data-theme="light"] a {
+  color: #245c8a;
+}
+
+html[data-theme="light"] a:hover {
+  color: var(--light-text-body);
+}
+
+html[data-theme="light"] b,
+html[data-theme="light"] strong {
+  color: var(--light-main);
+}
+
+html[data-theme="light"] #themeToggle {
+  background-color: var(--light-searchbar-background);
+  color: var(--light-text-primary);
+  border: 1px solid var(--light-border);
+}
+
+/* ===== Search ===== */
+
+html[data-theme="light"] #searchBar {
+  background-color: var(--light-searchbar-background);
+  border-color: var(--light-border);
+  color: var(--light-text-body);
+}
+
+html[data-theme="light"] #searchBar:focus {
+  border-color: var(--light-main);
+  background-color: #edf2f5;
+}
