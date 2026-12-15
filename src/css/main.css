@@ -167,10 +167,10 @@ li {
   .layout {
     flex-direction: column;
   }
-  .sidebar {
+
+  .main {
     width: 100%;
-    height: auto;
-    position: relative;
-    top: auto;
+    max-width: none;
+    padding: 16px;
   }
 }
