@@ -30,3 +30,12 @@
 .sidebar li.active {
   background-color: var(--dark-sidebar-active);
 }
+
+@media (max-width: 760px) {
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    top: auto;
+  }
+}
